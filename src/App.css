@@ -1,0 +1,2010 @@
+
+/* =========================
+   OVX GLOBAL STYLING
+========================= */
+
+:root {
+  --ivory: #F6F2EE;
+  --ink: #252321;
+  --champagne: #DED0C6;
+  --taupe: #B49A89;
+  --mocha: #79665B;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--ivory);
+  color: var(--ink);
+}
+
+button {
+  cursor: pointer;
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+  min-height: 650px;
+  padding: 55px 7%;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  align-items: center;
+  gap: 45px;
+  position: relative;
+  overflow: hidden;
+  background: #F6F2EE;
+}
+
+.hero-content {
+  max-width: 520px;
+  z-index: 2;
+}
+
+.hero-eyebrow {
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 600;
+  color: #79665B;
+  margin-bottom: 28px;
+}
+
+.hero-content h1 {
+  font-family: var(--heading-font);
+  font-size: clamp(58px, 6vw, 82px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -3px;
+  margin: 0;
+  color: #252321;
+}
+
+.hero-content h1 span {
+  color: #B49A89;
+  font-style: italic;
+}
+
+.hero-description {
+  max-width: 370px;
+  color: #79665B;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 25px 0 32px;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.hero-primary {
+  background: #252321;
+  color: #fff;
+  padding: 16px 24px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  transition: 0.3s ease;
+}
+
+.hero-primary:hover {
+  background: #79665B;
+}
+
+.hero-secondary {
+  color: #252321;
+  font-size: 10px;
+  letter-spacing: 1.3px;
+  border-bottom: 1px solid #B49A89;
+  padding-bottom: 7px;
+}
+
+.hero-visual {
+  width: 100%;
+  height: 540px;
+  overflow: hidden;
+}
+
+.hero-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.hero-index {
+  position: absolute;
+  bottom: 22px;
+  right: 7%;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #79665B;
+}
+
+/* =========================
+   LIPS COLLECTION
+========================= */
+
+.lips-section {
+  padding: 100px 7% 80px;
+  background: #F6F2EE;
+  color: #252321;
+}
+
+.lips-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.lips-overline {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #79665B;
+  margin-bottom: 12px;
+}
+
+.lips-heading h2 {
+  font-family: var(--heading-font);
+  font-size: 65px;
+  font-weight: 400;
+  letter-spacing: 5px;
+  margin: 0;
+}
+
+.lips-heading-line {
+  display: block;
+  width: 38px;
+  height: 1px;
+  background: #B49A89;
+  margin: 18px auto 0;
+}
+
+/* MAIN COLLECTION IMAGE */
+
+.lip-collection-banner {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #E9DED7;
+}
+
+.lip-collection-banner img {
+  width: 100%;
+  height: 480px;
+  object-fit: contain;
+  object-position: center;
+}
+
+.lip-banner-caption {
+  position: absolute;
+  left: 35px;
+  bottom: 30px;
+  color: #fff;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.25);
+  pointer-events: none;
+}
+
+.lip-banner-caption span {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.lip-banner-caption p {
+  font-family: var(--heading-font);
+  font-size: 25px;
+  margin: 9px 0 0;
+}
+
+/* =========================
+   PACKAGING DESIGNS
+========================= */
+
+.lip-style-heading {
+  text-align: center;
+  margin: 85px 0 35px;
+}
+
+.lip-style-heading > p,
+.lip-products-heading > div > p {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #79665B;
+}
+
+.lip-style-heading h3,
+.lip-products-heading h3 {
+  font-family: var(--heading-font);
+  font-weight: 400;
+  font-size: 32px;
+  margin: 10px 0 0;
+}
+
+.lip-styles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.lip-style-card {
+  background: #EEE7E1;
+}
+
+.lip-style-image {
+  height: 450px;
+  overflow: hidden;
+  background: #E9DED7;
+}
+
+.lip-style-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 0.6s ease;
+}
+
+.lip-style-card:hover .lip-style-image img {
+  transform: scale(1.025);
+}
+
+.lip-style-info {
+  padding: 23px 25px 28px;
+}
+
+.lip-style-info > span {
+  font-size: 8px;
+  letter-spacing: 2px;
+  color: #8C776A;
+}
+
+.lip-style-info h4 {
+  font-family: var(--heading-font);
+  font-size: 25px;
+  font-weight: 400;
+  margin: 9px 0;
+}
+
+.lip-style-info p {
+  color: #79665B;
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* =========================
+   PRODUCT COLLECTION
+========================= */
+
+.lip-products-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin: 95px 0 30px;
+}
+
+.lip-products-heading > span {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #79665B;
+}
+
+.lip-product-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.lip-product-card {
+  min-width: 0;
+}
+
+/* PRODUCT IMAGE - FULL DISPLAY */
+
+.lip-product-image {
+  position: relative;
+  height: 330px;
+  overflow: hidden;
+  background: #E9DED7;
+}
+
+.lip-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 0.5s ease;
+}
+
+.lip-product-card:hover .lip-product-image img {
+  transform: scale(1.025);
+}
+
+.lip-product-number {
+  position: absolute;
+  top: 13px;
+  left: 13px;
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #79665B;
+  background: rgba(255, 255, 255, 0.75);
+  padding: 7px 9px;
+}
+
+.lip-product-info {
+  padding: 16px 2px 0;
+}
+
+.lip-product-name {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+}
+
+.lip-product-name h4 {
+  font-family: var(--heading-font);
+  font-size: 17px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.lip-product-name > span {
+  font-size: 8px;
+  letter-spacing: 1px;
+  color: #A28C7D;
+}
+
+.lip-product-info > p {
+  font-size: 11px;
+  color: #79665B;
+  margin: 8px 0 13px;
+  line-height: 1.6;
+}
+
+.lip-shade-detail {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 9px;
+  color: #79665B;
+  letter-spacing: 0.5px;
+  margin-bottom: 15px;
+}
+
+.lip-shade-dot {
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  border: 1px solid rgba(37, 35, 33, 0.12);
+}
+
+.lip-product-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  border-top: 1px solid #DED0C6;
+  padding-top: 13px;
+}
+
+.lip-price {
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.lip-product-bottom button {
+  border: 0;
+  background: transparent;
+  color: #252321;
+  font-size: 8px;
+  letter-spacing: 1px;
+  padding: 7px 0 7px 5px;
+}
+
+.lip-product-bottom button span {
+  font-size: 15px;
+  margin-left: 4px;
+}
+
+.lip-product-bottom button:hover {
+  color: #A17D6D;
+}
+
+/* =========================
+   EDITORIAL IMAGE GALLERY
+========================= */
+
+.lip-gallery {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 80px;
+}
+
+.lip-gallery img {
+  width: 100%;
+  aspect-ratio: 1 / 1.15;
+  object-fit: contain;
+  background: #E9DED7;
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1000px) {
+  .lip-product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: 35px;
+  }
+
+  .lip-gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 45px 6%;
+    gap: 30px;
+  }
+
+  .hero-content h1 {
+    font-size: 62px;
+  }
+
+  .hero-visual {
+    height: 430px;
+  }
+}
+
+@media (max-width: 600px) {
+  .lips-section {
+    padding: 65px 5% 55px;
+  }
+
+  .lips-heading h2 {
+    font-size: 52px;
+  }
+
+  .lip-collection-banner img {
+    height: 330px;
+  }
+
+  .lip-banner-caption {
+    left: 17px;
+    bottom: 17px;
+  }
+
+  .lip-banner-caption p {
+    font-size: 19px;
+  }
+
+  .lip-styles {
+    grid-template-columns: 1fr;
+  }
+
+  .lip-style-image {
+    height: 390px;
+  }
+
+  .lip-style-heading {
+    margin-top: 65px;
+  }
+
+  .lip-style-heading h3,
+  .lip-products-heading h3 {
+    font-size: 26px;
+  }
+
+  .lip-products-heading {
+    margin-top: 65px;
+  }
+
+  .lip-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 13px;
+  }
+
+  .lip-product-image {
+    height: 270px;
+  }
+
+  .lip-product-name h4 {
+    font-size: 15px;
+  }
+
+  .lip-product-bottom {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .lip-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: 55px;
+  }
+}
+
+/* =========================
+   OVX BLUSH COLLECTION
+========================= */
+
+.blush-section {
+  padding: 100px 7% 90px;
+  background: #F6F2EE;
+  color: #252321;
+}
+
+.blush-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.blush-heading > p {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #79665B;
+  margin-bottom: 12px;
+}
+
+.blush-heading h2 {
+  font-family: var(--heading-font);
+  font-size: 65px;
+  font-weight: 400;
+  letter-spacing: 5px;
+  margin: 0;
+}
+
+.blush-heading > span {
+  display: block;
+  width: 38px;
+  height: 1px;
+  background: #B49A89;
+  margin: 18px auto 0;
+}
+
+/* MAIN PRODUCT LAYOUT */
+
+.blush-main {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.blush-product-visual {
+  height: 570px;
+  background: #E9DED7;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.blush-product-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  animation: blushFade 0.35s ease;
+}
+
+@keyframes blushFade {
+  from {
+    opacity: 0.5;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.blush-image-label {
+  position: absolute;
+  bottom: 18px;
+  left: 20px;
+  font-size: 8px;
+  letter-spacing: 2px;
+  color: #79665B;
+  background: rgba(255, 255, 255, 0.75);
+  padding: 9px 12px;
+}
+
+/* PRODUCT DETAILS */
+
+.blush-product-details {
+  max-width: 440px;
+  width: 100%;
+}
+
+.blush-eyebrow {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #9A8173;
+  margin-bottom: 17px;
+}
+
+.blush-product-details h3 {
+  font-family: var(--heading-font);
+  font-size: 38px;
+  font-weight: 400;
+  margin: 0 0 17px;
+}
+
+.blush-description {
+  font-size: 12px;
+  color: #79665B;
+  line-height: 2;
+  max-width: 360px;
+}
+
+.blush-divider {
+  height: 1px;
+  width: 100%;
+  background: #DED0C6;
+  margin: 27px 0;
+}
+
+.blush-select-label {
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #79665B;
+  margin-bottom: 17px;
+}
+
+/* SHADE SELECTION */
+
+.blush-shade-options {
+  display: flex;
+  gap: 13px;
+  flex-wrap: wrap;
+}
+
+.blush-shade-button {
+  background: transparent;
+  border: 1px solid transparent;
+  padding: 9px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  color: #79665B;
+  transition: 0.25s ease;
+}
+
+.blush-shade-button.active {
+  border-color: #B49A89;
+}
+
+.blush-swatch {
+  width: 29px;
+  height: 29px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.8);
+  box-shadow: 0 0 0 1px rgba(37,35,33,0.12);
+}
+
+.blush-shade-name {
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.blush-selected-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 26px;
+}
+
+.blush-selected-info > div > span,
+.blush-price-label {
+  font-size: 8px;
+  letter-spacing: 1.5px;
+  color: #9A8173;
+}
+
+.blush-selected-info h4 {
+  font-family: var(--heading-font);
+  font-size: 23px;
+  font-weight: 400;
+  margin: 7px 0;
+}
+
+.blush-selected-info p {
+  color: #79665B;
+  font-size: 11px;
+  margin: 0;
+}
+
+.blush-selected-dot {
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  border: 1px solid rgba(37,35,33,0.15);
+}
+
+/* PRICE AND BAG */
+
+.blush-price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.blush-price-row p {
+  font-family: var(--heading-font);
+  font-size: 20px;
+  margin: 8px 0 0;
+}
+
+.blush-add-button {
+  background: #252321;
+  color: white;
+  border: 1px solid #252321;
+  padding: 16px 22px;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  transition: 0.3s ease;
+}
+
+.blush-add-button:hover {
+  background: #79665B;
+  border-color: #79665B;
+}
+
+.blush-add-button span {
+  font-size: 15px;
+  margin-left: 8px;
+}
+
+.blush-note {
+  font-size: 10px;
+  color: #9A8173;
+  margin-top: 22px;
+  letter-spacing: 0.5px;
+}
+
+/* CAMPAIGN IMAGE */
+
+.blush-campaign {
+  margin-top: 100px;
+  height: 430px;
+  position: relative;
+  overflow: hidden;
+  background: #E9DED7;
+}
+
+.blush-campaign img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+.blush-campaign-caption {
+  position: absolute;
+  left: 35px;
+  bottom: 30px;
+  color: #fff;
+  text-shadow: 0 1px 8px rgba(0,0,0,0.3);
+  pointer-events: none;
+}
+
+.blush-campaign-caption p {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.blush-campaign-caption h3 {
+  font-family: var(--heading-font);
+  font-size: 30px;
+  font-weight: 400;
+  margin: 9px 0 0;
+}
+
+/* =========================
+   BLUSH RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+  .blush-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .blush-product-visual {
+    height: 470px;
+  }
+
+  .blush-product-details h3 {
+    font-size: 31px;
+  }
+}
+
+@media (max-width: 650px) {
+  .blush-section {
+    padding: 65px 5% 60px;
+  }
+
+  .blush-heading {
+    margin-bottom: 40px;
+  }
+
+  .blush-heading h2 {
+    font-size: 52px;
+  }
+
+  .blush-main {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .blush-product-visual {
+    height: 420px;
+  }
+
+  .blush-product-details {
+    max-width: none;
+  }
+
+  .blush-product-details h3 {
+    font-size: 32px;
+  }
+
+  .blush-shade-options {
+    gap: 8px;
+  }
+
+  .blush-shade-button {
+    padding: 9px 7px;
+  }
+
+  .blush-campaign {
+    margin-top: 65px;
+    height: 320px;
+  }
+
+  .blush-campaign-caption {
+    left: 17px;
+    bottom: 18px;
+  }
+
+  .blush-campaign-caption h3 {
+    font-size: 23px;
+  }
+}
+
+
+/* =================================
+   OVX — IMAGE ORIENTATION & COLUMNS
+================================= */
+
+/* Consistent two-column product layouts */
+.blush-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 65px;
+}
+
+/* Preserve original image proportions */
+.blush-product-visual img,
+.blush-campaign img,
+.lip-collection-banner img,
+.lip-style-image img,
+.lip-product-image img,
+.lip-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: unset;
+}
+
+/* Keep the blush image column aligned */
+.blush-product-visual {
+  min-width: 0;
+  height: auto;
+}
+
+/* Responsive layout */
+@media (max-width: 768px) {
+  .blush-main {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+/* =========================================
+   OVX — EDITORIAL IMAGE COLUMN SYSTEM
+========================================= */
+
+/* LIPS: full-width collection banner */
+.lip-collection-banner {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.lip-collection-banner img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: unset;
+}
+
+/* LIPS: two packaging columns */
+.lip-styles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+.lip-style-image {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.lip-style-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: unset;
+}
+
+/* LIPS: five product columns */
+.lip-product-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+.lip-product-image {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.lip-product-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: unset;
+}
+
+/* LIPS: editorial gallery */
+.lip-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+
+.lip-gallery img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: unset;
+}
+
+/* BLUSH: two-column product hero */
+.blush-main {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 60px;
+}
+
+.blush-product-visual {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.blush-product-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: unset;
+}
+
+/* BLUSH: full-width campaign image */
+.blush-campaign {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.blush-campaign img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: unset;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .lip-product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .blush-main {
+    gap: 30px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .lip-styles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .lip-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .lip-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .blush-main {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+}
+
+/* OVX — GLOBAL DARK LUXURY THEME */
+
+html,
+body,
+#root,
+main {
+  background: #080808 !important;
+  color: #F5F0EB;
+}
+
+.lips-section,
+.blush-section {
+  background: #080808 !important;
+  color: #F5F0EB;
+}
+
+.lips-heading h2,
+.blush-heading h2,
+.lip-style-heading h3,
+.lip-products-heading h3,
+.blush-product-details h3,
+.blush-selected-info h4 {
+  color: #F5F0EB;
+}
+
+.lips-heading p,
+.blush-heading p,
+.lip-style-info p,
+.lip-product-info p,
+.blush-description {
+  color: #B8ADA5;
+}
+
+.lip-style-card,
+.lip-product-card {
+  background: #111111;
+  border: 1px solid #292421;
+}
+
+.lip-style-info h4,
+.lip-product-info h4 {
+  color: #F5F0EB;
+}
+
+.lip-product-bottom button,
+.blush-add-button {
+  background: #CDBBAA;
+  color: #080808;
+}
+
+.lip-shade-detail,
+.blush-selected-info {
+  color: #D8C9BC;
+}
+
+.lip-products-heading span,
+.lip-product-number,
+.blush-note {
+  color: #B49A89;
+}
+
+.blush-divider {
+  background: #38302B;
+}
+
+.blush-shade-button {
+  color: #F5F0EB;
+}
+
+/* OVX BEAUTY EDITORIAL ANNOTATIONS */
+
+.blush-campaign {
+  position: relative;
+  overflow: hidden;
+}
+
+.blush-campaign > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.makeup-annotation {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  pointer-events: none;
+  color: #e7d4c1;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 9px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  white-space: nowrap;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.5);
+}
+
+.makeup-annotation svg {
+  width: 85px;
+  height: 38px;
+  overflow: visible;
+}
+
+.makeup-annotation svg path {
+  fill: none;
+  stroke: #d8c3ad;
+  stroke-width: 1;
+}
+
+
+.annotation-skin {
+  top: 10;
+  left: 22%;
+}
+
+.annotation-cheek {
+  top: 35%;
+  right: 35%;
+  align-items: flex-end;
+}
+
+.annotation-glow {
+  top: 58%;
+  left: 65%;
+}
+
+.annotation-lips {
+  top: 58%;
+  right: 75%;
+  align-items: flex-end;
+}
+
+
+/* =================================
+   OVX MASCARA COLLECTION
+================================= */
+
+.mascara-section {
+  background: #080808;
+  color: #F5F0EB;
+  padding: 110px 8%;
+}
+
+.mascara-heading {
+  text-align: center;
+  margin-bottom: 75px;
+}
+
+.mascara-heading > p {
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: #B49A89;
+  margin-bottom: 14px;
+}
+
+.mascara-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 6vw, 75px);
+  font-weight: 400;
+  letter-spacing: 7px;
+  margin: 0;
+}
+
+.mascara-heading span {
+  display: block;
+  width: 55px;
+  height: 1px;
+  background: #CDBBAA;
+  margin: 22px auto 0;
+}
+
+.mascara-main {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 85px;
+  max-width: 1250px;
+  margin: auto;
+}
+
+.mascara-visual {
+  position: relative;
+  min-width: 0;
+  background: #111;
+}
+
+.mascara-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mascara-image-label {
+  position: absolute;
+  bottom: 20px;
+  left: 22px;
+  color: #F5F0EB;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.mascara-details {
+  max-width: 440px;
+}
+
+.mascara-eyebrow {
+  color: #B49A89;
+  font-size: 10px;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.mascara-details h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 3.5vw, 46px);
+  font-weight: 400;
+  line-height: 1.2;
+  margin: 0 0 25px;
+}
+
+.mascara-description {
+  color: #B8ADA5;
+  font-size: 13px;
+  line-height: 2;
+  max-width: 390px;
+}
+
+.mascara-divider {
+  height: 1px;
+  background: #302923;
+  margin: 30px 0;
+}
+
+.mascara-feature {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin: 20px 0;
+}
+
+.mascara-feature span {
+  color: #B49A89;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.mascara-feature p {
+  color: #E7DED6;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.mascara-price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.mascara-price-row > div > span {
+  color: #B49A89;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.mascara-price-row > div > p {
+  color: #F5F0EB;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.mascara-price-row button {
+  border: none;
+  background: #CDBBAA;
+  color: #080808;
+  padding: 17px 25px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  transition: background 0.3s ease;
+}
+
+.mascara-price-row button:hover {
+  background: #F5F0EB;
+}
+
+.mascara-price-row button span {
+  margin-left: 10px;
+  font-size: 15px;
+}
+
+.mascara-note {
+  margin-top: 25px;
+  color: #8F8177;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 768px) {
+  .mascara-section {
+    padding: 75px 6%;
+  }
+
+  .mascara-heading {
+    margin-bottom: 45px;
+  }
+
+  .mascara-main {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .mascara-details {
+    max-width: 100%;
+  }
+
+  .mascara-price-row {
+    flex-wrap: wrap;
+  }
+}
+
+/* OVX MASCARA — TWO PRODUCT COLLECTION */
+
+.mascara-section {
+  background: #080808;
+  color: #F5F0EB;
+  padding: 110px 8%;
+}
+
+.mascara-heading {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.mascara-heading > p {
+  color: #B49A89;
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+.mascara-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 6vw, 75px);
+  font-weight: 400;
+  letter-spacing: 7px;
+  margin: 0;
+}
+
+.mascara-heading span {
+  display: block;
+  width: 55px;
+  height: 1px;
+  background: #CDBBAA;
+  margin: 22px auto 0;
+}
+
+.mascara-products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 35px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.mascara-product-card {
+  background: #111;
+  border: 1px solid #292421;
+  min-width: 0;
+}
+
+.mascara-product-image {
+  position: relative;
+  background: #111;
+  overflow: hidden;
+}
+
+.mascara-product-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 0.6s ease;
+}
+
+.mascara-product-card:hover .mascara-product-image img {
+  transform: scale(1.025);
+}
+
+.mascara-product-image > span {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  color: #F5F0EB;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.mascara-product-info {
+  padding: 28px;
+}
+
+.mascara-eyebrow {
+  color: #B49A89;
+  font-size: 9px;
+  letter-spacing: 2.5px;
+  margin-bottom: 15px;
+}
+
+.mascara-product-info h3 {
+  color: #F5F0EB;
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: 27px;
+  margin: 0 0 15px;
+}
+
+.mascara-description {
+  color: #B8ADA5;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.mascara-card-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-top: 1px solid #302923;
+  margin-top: 25px;
+  padding-top: 22px;
+}
+
+.mascara-card-bottom > span {
+  color: #CDBBAA;
+  font-size: 12px;
+}
+
+.mascara-card-bottom button {
+  border: none;
+  background: #CDBBAA;
+  color: #080808;
+  padding: 14px 17px;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.mascara-card-bottom button:hover {
+  background: #F5F0EB;
+}
+
+.mascara-note {
+  text-align: center;
+  color: #8F8177;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  margin-top: 55px;
+}
+
+@media (max-width: 700px) {
+  .mascara-section {
+    padding: 75px 6%;
+  }
+
+  .mascara-products-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .mascara-product-info {
+    padding: 22px;
+  }
+}
+
+
+
+
+/* OVX — REFINED LIP LINER EDITORIAL */
+
+.lip-liner-feature {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: 680px;
+  overflow: hidden;
+  background: #080808;
+  display: flex;
+  align-items: center;
+  margin: 85px 0;
+}
+
+.lip-liner-background {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.lip-liner-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    90deg,
+    rgba(8, 8, 8, 0.78),
+    rgba(8, 8, 8, 0.32) 48%,
+    rgba(8, 8, 8, 0.05)
+  );
+}
+
+.lip-liner-content {
+  position: relative;
+  z-index: 2;
+  width: 43%;
+  padding: 70px 0 70px 8%;
+}
+
+.lip-liner-eyebrow {
+  color: #CDBBAA;
+  font-size: 8px;
+  letter-spacing: 3px;
+  margin-bottom: 25px;
+}
+
+.lip-liner-content h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 4.2vw, 58px);
+  font-weight: 400;
+  line-height: 1.2;
+  color: #F5F0EB;
+  margin: 0 0 20px;
+}
+
+.lip-liner-content h3 span {
+  color: #CDBBAA;
+  font-style: italic;
+}
+
+.lip-liner-description {
+  max-width: 280px;
+  color: #D0C5BC;
+  font-size: 11px;
+  line-height: 1.9;
+  margin-bottom: 28px;
+}
+
+.lip-liner-product {
+  display: none;
+}
+
+.lip-liner-feature::after {
+  content: '';
+  position: absolute;
+  right: 7%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 34%;
+  height: 82%;
+  background-image: url('https://res.cloudinary.com/n6pdcepj/image/upload/v1797782701/file_0000000009588211a17ff89b3a817215.png');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.lip-liner-button {
+  background: transparent;
+  color: #E8D8C9;
+  border: 1px solid rgba(205, 187, 170, 0.65);
+  padding: 14px 23px;
+  font-size: 8px;
+  letter-spacing: 2px;
+  transition: 0.3s ease;
+}
+
+.lip-liner-button:hover {
+  background: #CDBBAA;
+  color: #080808;
+}
+
+.lip-liner-button span {
+  margin-left: 12px;
+}
+
+.lip-liner-index {
+  position: absolute;
+  right: 30px;
+  bottom: 22px;
+  color: #D0C5BC;
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 700px) {
+  .lip-liner-feature {
+    min-height: 600px;
+    align-items: flex-end;
+  }
+
+  .lip-liner-content {
+    width: 100%;
+    padding: 35px 25px;
+  }
+
+  .lip-liner-content h3 {
+    font-size: 39px;
+  }
+
+  .lip-liner-feature::after {
+    width: 48%;
+    height: 55%;
+    right: 4%;
+    top: 30%;
+    transform: translateY(-50%);
+  }
+
+  .lip-liner-overlay {
+    background: linear-gradient(
+      0deg,
+      rgba(8, 8, 8, 0.96),
+      rgba(8, 8, 8, 0.15) 100%
+    );
+  }
+}
+
+/* FOUNDATION — OVX LUXURY COLLECTION */
+
+.foundation-section {
+  background: #080808;
+  color: #F5F0EB;
+  padding: 110px 7%;
+}
+
+.foundation-heading {
+  text-align: center;
+  margin-bottom: 65px;
+}
+
+.foundation-heading > span {
+  font-size: 8px;
+  letter-spacing: 3px;
+  color: #CDBBAA;
+}
+
+.foundation-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 5vw, 68px);
+  font-weight: 400;
+  letter-spacing: 3px;
+  margin: 17px 0 10px;
+}
+
+.foundation-heading h2 span {
+  color: #CDBBAA;
+}
+
+.foundation-heading p {
+  color: #B8ADA5;
+  font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+.foundation-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 35px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.foundation-card {
+  min-width: 0;
+}
+
+.foundation-image-wrap {
+  position: relative;
+  height: 540px;
+  overflow: hidden;
+  background: #111;
+}
+
+.foundation-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.7s ease;
+}
+
+.foundation-card:hover .foundation-image {
+  transform: scale(1.035);
+}
+
+.foundation-number {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: #CDBBAA;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.foundation-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 15px;
+  padding: 23px 2px;
+  border-bottom: 1px solid #292421;
+}
+
+.foundation-details h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 400;
+  margin: 0 0 8px;
+}
+
+.foundation-details p {
+  color: #B8ADA5;
+  font-size: 10px;
+  margin: 0 0 13px;
+}
+
+.foundation-price {
+  color: #CDBBAA;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.foundation-add {
+  flex-shrink: 0;
+  background: transparent;
+  border: 1px solid #6F6055;
+  color: #F5F0EB;
+  padding: 13px 15px;
+  font-size: 8px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.foundation-add:hover {
+  background: #CDBBAA;
+  color: #080808;
+  border-color: #CDBBAA;
+}
+
+.foundation-add span {
+  margin-left: 10px;
+}
+
+.foundation-bottom {
+  max-width: 1100px;
+  margin: 65px auto 0;
+  padding-top: 17px;
+  border-top: 1px solid #292421;
+  display: flex;
+  justify-content: space-between;
+  color: #81766E;
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 700px) {
+  .foundation-section {
+    padding: 75px 5%;
+  }
+
+  .foundation-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .foundation-image-wrap {
+    height: 430px;
+  }
+
+  .foundation-details h3 {
+    font-size: 17px;
+  }
+
+  .foundation-bottom {
+    font-size: 7px;
+  }
+}
+
+/* OVX COMPACT COLLECTION */
+
+.compact-section {
+  background: #080808;
+  color: #F5F0EB;
+  padding: 110px 7%;
+}
+
+.compact-heading {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.compact-heading > span {
+  color: #CDBBAA;
+  font-size: 8px;
+  letter-spacing: 3px;
+}
+
+.compact-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 5vw, 68px);
+  font-weight: 400;
+  letter-spacing: 3px;
+  margin: 17px 0 10px;
+}
+
+.compact-heading h2 span {
+  color: #CDBBAA;
+}
+
+.compact-heading p {
+  color: #B8ADA5;
+  font-size: 11px;
+}
+
+.compact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 35px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.compact-image-wrap {
+  position: relative;
+  height: 520px;
+  background: #111;
+  overflow: hidden;
+}
+
+.compact-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.6s ease;
+}
+
+.compact-card:hover .compact-image-wrap img {
+  transform: scale(1.035);
+}
+
+.compact-image-wrap > span {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  color: #CDBBAA;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.compact-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 15px;
+  padding: 23px 2px;
+  border-bottom: 1px solid #292421;
+}
+
+.compact-details h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  font-weight: 400;
+  margin: 0 0 8px;
+}
+
+.compact-details p {
+  color: #B8ADA5;
+  font-size: 10px;
+  margin: 0 0 13px;
+}
+
+.compact-details div > span {
+  color: #CDBBAA;
+  font-size: 11px;
+}
+
+.compact-details button {
+  flex-shrink: 0;
+  padding: 13px 15px;
+  background: transparent;
+  border: 1px solid #6F6055;
+  color: #F5F0EB;
+  font-size: 8px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.compact-details button:hover {
+  background: #CDBBAA;
+  color: #080808;
+}
+
+.compact-details button span {
+  margin-left: 9px;
+}
+
+@media (max-width: 700px) {
+  .compact-section {
+    padding: 75px 5%;
+  }
+
+  .compact-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .compact-image-wrap {
+    height: 430px;
+  }
+}

@@ -1,0 +1,70 @@
+﻿import { Link } from "react-router-dom";
+import { useShop } from "../context/ShopContext";
+
+export default function ProductCard({ product }) {
+  const { addToBag, toggleWishlist, isWishlisted } = useShop();
+  const saved = isWishlisted(product.id);
+
+  return (
+    <article className="shop-product-card">
+      <div className="shop-product-image">
+        <Link to={`/product/${product.id}`} aria-label={`View ${product.name}`}>
+          <img src={product.image} alt={product.name} />
+        </Link>
+
+        <button
+          className={`wishlist-heart ${saved ? "saved" : ""}`}
+          onClick={() => toggleWishlist(product)}
+          aria-label={saved ? "Remove from wishlist" : "Add to wishlist"}
+          aria-pressed={saved}
+          type="button"
+        >
+          <svg
+            className="kiss-mark-svg"
+            viewBox="0 0 32 26"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <path
+              className="kiss-lips"
+              d="M2 9.1
+              C4.1 6.8 7.2 5.4 9.7 6.7
+              C11 7.4 11.9 8.2 16 8.2
+              C20.1 8.2 21 7.4 22.3 6.7
+              C24.8 5.4 27.9 6.8 30 9.1
+              C27.7 15.4 22.1 21.1 16 23
+              C9.9 21.1 4.3 15.4 2 9.1Z"
+            />
+            <path
+              className="kiss-separation"
+              d="M3.2 9.2
+              C7.4 8.1 10.5 9.1 13 10.5
+              C14.1 11.1 14.9 11.3 16 11.3
+              C17.1 11.3 17.9 11.1 19 10.5
+              C21.5 9.1 24.6 8.1 28.8 9.2"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <div className="shop-product-info">
+        <span className="shop-product-shade">
+          {product.shade ? `SHADE ${product.shade}` : product.category?.toUpperCase()}
+        </span>
+
+        <Link className="shop-product-title-link" to={`/product/${product.id}`}>
+          <h3>{product.name}</h3>
+        </Link>
+
+        <p>{product.description}</p>
+
+        <div className="shop-product-bottom">
+          <strong>₹{product.price.toLocaleString("en-IN")}</strong>
+          <button onClick={() => addToBag(product)}>
+            ADD TO BAG +
+          </button>
+        </div>
+      </div>
+    </article>
+  );
+}

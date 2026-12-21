@@ -1,0 +1,2544 @@
+﻿/* ==================================
+   OVX MULTI-PAGE SHOPPING EXPERIENCE
+   ================================== */
+
+:root {
+  --ovx-black: #080808;
+  --ovx-surface: #111111;
+  --ovx-ivory: #F5F0EB;
+  --ovx-champagne: #CDBBAA;
+  --ovx-muted: #B8ADA5;
+  --ovx-border: #292421;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.ovx-site-navbar {
+  min-height: 76px;
+  padding: 0 6%;
+  background: #080808;
+  border-bottom: 1px solid #292421;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  position: relative;
+  z-index: 20;
+}
+
+.ovx-wordmark {
+  font-family: 'Playfair Display', serif;
+  color: var(--ovx-ivory);
+  text-decoration: none;
+  font-size: 31px;
+  letter-spacing: 4px;
+}
+
+.ovx-wordmark span {
+  color: var(--ovx-champagne);
+}
+
+.ovx-site-navbar nav,
+.ovx-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.ovx-site-navbar nav a,
+.ovx-nav-actions a {
+  color: var(--ovx-ivory);
+  text-decoration: none;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.ovx-site-navbar nav a:hover,
+.ovx-nav-actions a:hover {
+  color: var(--ovx-champagne);
+}
+
+.ovx-nav-actions {
+  gap: 20px;
+}
+
+.ovx-nav-actions small {
+  color: var(--ovx-champagne);
+}
+
+/* HOME LIPS CAMPAIGN */
+
+.home-lips-feature {
+  position: relative;
+  min-height: 590px;
+  overflow: hidden;
+  background: #111;
+}
+
+.home-lips-feature > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.home-lips-overlay {
+  position: relative;
+  z-index: 2;
+  min-height: 590px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 9%;
+  background: linear-gradient(90deg, rgba(8,8,8,.78), rgba(8,8,8,.18) 75%);
+}
+
+.home-lips-overlay > span,
+.lips-page-hero-content > span,
+.home-collection-intro > span {
+  color: var(--ovx-champagne);
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.home-lips-overlay h1,
+.lips-page-hero h1 {
+  color: var(--ovx-ivory);
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(43px, 6vw, 78px);
+  font-weight: 400;
+  line-height: 1.12;
+  margin: 22px 0;
+}
+
+.home-lips-overlay p,
+.lips-page-hero-content p {
+  color: #e2d8d0;
+  font-size: 12px;
+  letter-spacing: .5px;
+}
+
+.luxury-link {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 15px 22px;
+  border: 1px solid var(--ovx-champagne);
+  color: var(--ovx-ivory);
+  text-decoration: none;
+  font-size: 9px;
+  letter-spacing: 2px;
+  transition: .3s;
+}
+
+.luxury-link:hover {
+  background: var(--ovx-champagne);
+  color: #080808;
+}
+
+.home-lips-index {
+  position: absolute;
+  right: 35px;
+  bottom: 25px;
+  z-index: 3;
+  color: var(--ovx-ivory);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.home-collection-intro {
+  text-align: center;
+  padding: 85px 20px 30px;
+}
+
+.home-collection-intro h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 35px;
+  font-weight: 400;
+  color: var(--ovx-ivory);
+}
+
+.home-collection-intro p {
+  color: var(--ovx-muted);
+  font-size: 11px;
+}
+
+/* LIPS PAGE */
+
+.lips-page {
+  background: var(--ovx-black);
+  color: var(--ovx-ivory);
+}
+
+.lips-page-hero {
+  position: relative;
+  height: 590px;
+  overflow: hidden;
+  background: #111;
+}
+
+.lips-page-hero > img {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.lips-page-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(8,8,8,.72), transparent 85%);
+}
+
+.lips-page-hero-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 0 9%;
+}
+
+.lips-catalogue {
+  padding: 100px 7%;
+}
+
+.catalogue-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.catalogue-heading > div > span,
+.four-pack-copy > span {
+  color: var(--ovx-champagne);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.catalogue-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: clamp(30px, 4vw, 44px);
+  margin: 12px 0 7px;
+}
+
+.catalogue-heading p {
+  color: var(--ovx-muted);
+  font-size: 11px;
+}
+
+.catalogue-count {
+  color: var(--ovx-muted);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.shop-product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px 22px;
+}
+
+.shop-product-card {
+  min-width: 0;
+}
+
+.shop-product-image {
+  height: 390px;
+  position: relative;
+  background: #111;
+  overflow: hidden;
+}
+
+.shop-product-image > img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+  transition: transform .5s ease;
+}
+
+.shop-product-card:hover .shop-product-image > img {
+  transform: scale(1.04);
+}
+
+.wishlist-heart {
+  position: absolute;
+  right: 15px;
+  top: 15px;
+  width: 37px;
+  height: 37px;
+  border: 1px solid #5a5049;
+  border-radius: 50%;
+  background: rgba(8,8,8,.8);
+  color: var(--ovx-ivory);
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.wishlist-heart.saved {
+  color: #d98a9a;
+}
+
+.shop-product-info {
+  padding: 18px 2px;
+}
+
+.shop-product-shade {
+  color: var(--ovx-champagne);
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.shop-product-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 400;
+  margin: 9px 0;
+}
+
+.shop-product-info p {
+  color: var(--ovx-muted);
+  font-size: 10px;
+  line-height: 1.7;
+  min-height: 32px;
+}
+
+.shop-product-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 17px;
+}
+
+.shop-product-bottom strong {
+  color: var(--ovx-champagne);
+  font-size: 12px;
+}
+
+.shop-product-bottom button {
+  background: transparent;
+  color: var(--ovx-ivory);
+  border: 1px solid #64574e;
+  padding: 12px 13px;
+  font-size: 8px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.shop-product-bottom button:hover {
+  background: var(--ovx-champagne);
+  color: #080808;
+}
+
+/* FOUR LIPSTICK OFFER */
+
+.four-pack-offer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+  padding: 75px 9%;
+  background: #13100f;
+  border-top: 1px solid var(--ovx-border);
+  border-bottom: 1px solid var(--ovx-border);
+}
+
+.four-pack-copy h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(35px, 4vw, 53px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.four-pack-copy h2 i {
+  color: var(--ovx-champagne);
+}
+
+.four-pack-copy p {
+  color: var(--ovx-muted);
+  font-size: 11px;
+  line-height: 1.9;
+  max-width: 330px;
+}
+
+.four-pack-copy > strong {
+  display: inline-block;
+  margin-top: 18px;
+  color: var(--ovx-champagne);
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.four-pack-visual {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  align-items: center;
+  gap: 9px;
+}
+
+.four-pack-visual img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  background: #0b0b0b;
+}
+
+/* LINER EDITORIAL */
+
+.liner-editorial {
+  position: relative;
+  height: 440px;
+  overflow: hidden;
+  margin-bottom: 40px;
+  background: #111;
+}
+
+.liner-editorial > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.liner-editorial > div {
+  position: absolute;
+  left: 7%;
+  top: 50%;
+  transform: translateY(-50%);
+  max-width: 340px;
+}
+
+.liner-editorial > div span {
+  color: var(--ovx-champagne);
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.liner-editorial h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 38px;
+  font-weight: 400;
+}
+
+.liner-editorial p {
+  font-size: 11px;
+  color: #d4c9c0;
+  line-height: 1.8;
+}
+
+.liner-product-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+/* BAG AND WISHLIST */
+
+.bag-page,
+.wishlist-page {
+  min-height: 75vh;
+  background: var(--ovx-black);
+  color: var(--ovx-ivory);
+  padding: 80px 7%;
+}
+
+.bag-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.bag-heading > span {
+  color: var(--ovx-champagne);
+  font-size: 9px;
+  letter-spacing: 3px;
+}
+
+.bag-heading h1 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: 48px;
+  margin: 15px 0;
+}
+
+.bag-heading p {
+  color: var(--ovx-muted);
+  font-size: 11px;
+}
+
+.bag-layout {
+  display: grid;
+  grid-template-columns: 1.5fr .8fr;
+  gap: 55px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.bag-item {
+  display: flex;
+  gap: 22px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--ovx-border);
+}
+
+.bag-item-image {
+  width: 145px;
+  height: 170px;
+  background: var(--ovx-surface);
+  flex-shrink: 0;
+}
+
+.bag-item-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.bag-item-info > span {
+  color: var(--ovx-champagne);
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.bag-item-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: 19px;
+}
+
+.bag-item-info > strong {
+  color: var(--ovx-champagne);
+  font-size: 12px;
+}
+
+.quantity-control {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 15px 0;
+}
+
+.quantity-control button {
+  width: 27px;
+  height: 27px;
+  background: transparent;
+  color: var(--ovx-ivory);
+  border: 1px solid #64574e;
+  cursor: pointer;
+}
+
+.quantity-control span {
+  font-size: 12px;
+}
+
+.remove-item {
+  background: none;
+  border: 0;
+  color: #ad9183;
+  font-size: 8px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+}
+
+.bag-summary {
+  padding: 28px;
+  background: #111;
+  border: 1px solid var(--ovx-border);
+  height: fit-content;
+}
+
+.bag-summary > span {
+  color: var(--ovx-champagne);
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+.bag-summary h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: 27px;
+}
+
+.bag-summary > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 19px 0;
+  font-size: 11px;
+}
+
+.bag-summary > div strong {
+  font-weight: 400;
+}
+
+.bag-summary .discount-row {
+  color: #b9c69d;
+}
+
+.bag-summary .bag-total {
+  border-top: 1px solid var(--ovx-border);
+  padding-top: 20px;
+  font-size: 15px;
+}
+
+.bag-summary .bag-total strong {
+  color: var(--ovx-champagne);
+}
+
+.offer-message {
+  color: var(--ovx-muted);
+  font-size: 10px;
+  line-height: 1.8;
+}
+
+.checkout-button {
+  width: 100%;
+  padding: 16px 10px;
+  margin-top: 15px;
+  background: #292421;
+  color: #a69a91;
+  border: 1px solid #554a43;
+  font-size: 9px;
+  letter-spacing: 1px;
+  cursor: not-allowed;
+}
+
+.empty-shop-page {
+  min-height: 55vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: var(--ovx-black);
+  color: var(--ovx-ivory);
+  padding: 60px 20px;
+}
+
+.empty-shop-page > span {
+  color: var(--ovx-champagne);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.empty-shop-page h1,
+.empty-shop-page h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  font-size: 36px;
+}
+
+.empty-shop-page p {
+  color: var(--ovx-muted);
+  font-size: 11px;
+}
+
+/* FOOTER */
+
+.ovx-site-footer {
+  padding: 45px 7%;
+  background: #080808;
+  border-top: 1px solid var(--ovx-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.ovx-site-footer p,
+.ovx-site-footer > span {
+  color: var(--ovx-muted);
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .shop-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bag-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .four-pack-offer {
+    grid-template-columns: 1fr;
+  }
+
+  .four-pack-visual img {
+    height: 160px;
+  }
+}
+
+@media (max-width: 600px) {
+  .ovx-site-navbar {
+    min-height: 65px;
+    padding: 0 4%;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .ovx-wordmark {
+    font-size: 25px;
+  }
+
+  .ovx-site-navbar nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 17px;
+    padding: 10px 0 13px;
+  }
+
+  .ovx-site-navbar nav a {
+    font-size: 8px;
+  }
+
+  .ovx-nav-actions {
+    gap: 12px;
+  }
+
+  .home-lips-feature,
+  .home-lips-overlay {
+    min-height: 480px;
+  }
+
+  .lips-page-hero {
+    height: 450px;
+  }
+
+  .lips-catalogue {
+    padding: 65px 5%;
+  }
+
+  .shop-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 12px;
+  }
+
+  .shop-product-image {
+    height: 250px;
+  }
+
+  .shop-product-info h3 {
+    font-size: 16px;
+  }
+
+  .shop-product-info p {
+    font-size: 9px;
+  }
+
+  .shop-product-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .shop-product-bottom button {
+    width: 100%;
+  }
+
+  .catalogue-heading {
+    align-items: flex-start;
+  }
+
+  .catalogue-count {
+    padding-top: 5px;
+  }
+
+  .four-pack-offer {
+    padding: 55px 6%;
+  }
+
+  .four-pack-visual img {
+    height: 110px;
+  }
+
+  .liner-editorial {
+    height: 350px;
+  }
+
+  .liner-editorial h3 {
+    font-size: 29px;
+  }
+
+  .bag-page,
+  .wishlist-page {
+    padding: 55px 5%;
+  }
+
+  .bag-heading h1 {
+    font-size: 38px;
+  }
+
+  .bag-item-image {
+    width: 105px;
+    height: 140px;
+  }
+
+  .ovx-site-footer {
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+  }
+}
+
+/* =====================================
+   OVX LIPS PAGE — IMAGE AND PRODUCT FIX
+===================================== */
+
+.lips-page {
+  background: #080808;
+  color: #f5f0eb;
+  min-height: 100vh;
+}
+
+.lips-page-hero {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #111;
+}
+
+.lips-page-hero > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 760px;
+  object-fit: contain;
+}
+
+.lips-page-hero-caption {
+  padding: 28px 7%;
+  text-align: center;
+}
+
+.lips-page-hero-caption span,
+.lips-products-intro span,
+.four-pack-copy > span,
+.lips-liner-copy > span {
+  color: #cdbbaa;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.lips-page-hero-caption h1 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(34px, 5vw, 64px);
+  font-weight: 400;
+  letter-spacing: 3px;
+  margin: 12px 0;
+}
+
+.lips-page-hero-caption p {
+  color: #b8ada5;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.lips-products-area {
+  padding: 75px 6%;
+}
+
+.lips-products-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 25px;
+  margin-bottom: 42px;
+}
+
+.lips-products-intro h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 400;
+  margin: 12px 0 0;
+}
+
+.lips-products-intro > p {
+  color: #b8ada5;
+  font-size: 13px;
+  max-width: 310px;
+  line-height: 1.8;
+}
+
+.lips-product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px 20px;
+}
+
+/* Preserve the complete original product image.
+   No forced cropping or stretching. */
+
+.lips-product-grid .shop-product-image {
+  height: 390px;
+  aspect-ratio: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background: #111;
+}
+
+.lips-product-grid .shop-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain !important;
+  object-position: center;
+  display: block;
+  padding: 10px;
+}
+
+.lips-product-grid .shop-product-info {
+  padding-top: 17px;
+}
+
+.lips-product-grid .shop-product-info h3 {
+  color: #f5f0eb;
+  font-family: "Playfair Display", serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.lips-product-grid .shop-product-shade {
+  color: #cdbbaa;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.lips-product-grid .shop-product-info > p {
+  color: #b8ada5;
+  font-size: 11px;
+}
+
+.lips-product-grid .shop-product-bottom strong {
+  color: #f5f0eb;
+}
+
+.lips-product-grid .shop-product-bottom button {
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+/* Four-piece combination */
+
+.lips-four-pack {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 7%;
+  padding: 75px 8%;
+  margin: 30px 0;
+  background: #111;
+}
+
+.four-pack-visual {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  gap: 12px;
+}
+
+.four-pack-item {
+  min-width: 0;
+  height: 260px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #181513;
+}
+
+.four-pack-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 7px;
+}
+
+.four-pack-copy h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+  font-size: clamp(30px, 4vw, 49px);
+  line-height: 1.2;
+  margin: 17px 0;
+}
+
+.four-pack-copy > p {
+  color: #b8ada5;
+  font-size: 13px;
+  line-height: 1.9;
+  max-width: 420px;
+}
+
+.four-pack-price {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 25px 0;
+}
+
+.four-pack-price strong {
+  font-family: "Playfair Display", serif;
+  font-size: 27px;
+  font-weight: 400;
+}
+
+.four-pack-price span {
+  color: #cdbbaa;
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+
+.four-pack-copy button,
+.lips-liner-copy > button {
+  border: 1px solid #cdbbaa;
+  background: #cdbbaa;
+  color: #080808;
+  padding: 15px 23px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.four-pack-copy button:hover,
+.lips-liner-copy > button:hover {
+  background: transparent;
+  color: #cdbbaa;
+}
+
+.four-pack-copy small {
+  display: block;
+  margin-top: 12px;
+  color: #8f837b;
+  font-size: 10px;
+}
+
+/* Lip liner placed AFTER the lipstick collection and four-pack */
+
+.lips-liner-editorial {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 7%;
+  padding: 70px 8%;
+}
+
+.lips-liner-image {
+  width: 100%;
+  overflow: hidden;
+  background: #111;
+}
+
+.lips-liner-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.lips-liner-copy h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(34px, 4vw, 52px);
+  line-height: 1.2;
+  font-weight: 400;
+  margin: 18px 0;
+}
+
+.lips-liner-copy h2 em {
+  color: #cdbbaa;
+}
+
+.lips-liner-copy > p {
+  color: #b8ada5;
+  font-size: 13px;
+  line-height: 1.9;
+  max-width: 390px;
+}
+
+.lips-liner-product {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 28px 0;
+  padding: 18px 0;
+  border-top: 1px solid #292421;
+  border-bottom: 1px solid #292421;
+}
+
+.lips-liner-product img {
+  width: 105px;
+  height: 125px;
+  object-fit: contain;
+}
+
+.lips-liner-product h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.lips-liner-product p {
+  color: #b8ada5;
+  font-size: 11px;
+}
+
+.lips-liner-product strong {
+  font-size: 13px;
+}
+
+@media (max-width: 900px) {
+  .lips-product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .lips-four-pack,
+  .lips-liner-editorial {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .four-pack-item {
+    height: 220px;
+  }
+}
+
+@media (max-width: 560px) {
+  .lips-products-area {
+    padding: 45px 5%;
+  }
+
+  .lips-products-intro {
+    display: block;
+  }
+
+  .lips-products-intro > p {
+    margin-top: 15px;
+  }
+
+  .lips-product-grid {
+    gap: 25px 12px;
+  }
+
+  .lips-product-grid .shop-product-image {
+    height: 245px;
+  }
+
+  .lips-four-pack,
+  .lips-liner-editorial {
+    padding: 45px 5%;
+  }
+
+  .four-pack-visual {
+    gap: 5px;
+  }
+
+  .four-pack-item {
+    height: 145px;
+  }
+}
+
+/* FOUR INDIVIDUAL FOUR-SHADE COMBINATION PACKS */
+
+.lips-bundle-section {
+  padding: 85px 6%;
+  background: #101010;
+}
+
+.lips-bundle-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.lips-bundle-heading > span {
+  color: #cdbbaa;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.lips-bundle-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+  font-size: clamp(32px, 4vw, 48px);
+  margin: 14px 0;
+}
+
+.lips-bundle-heading p {
+  color: #b8ada5;
+  font-size: 12px;
+}
+
+.lips-bundle-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.lips-bundle-card {
+  min-width: 0;
+  background: #171513;
+  border: 1px solid #292421;
+}
+
+.lips-bundle-image {
+  height: 340px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  background: #f2eeea;
+}
+
+.lips-bundle-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+
+.lips-bundle-discount {
+  position: absolute;
+  top: 13px;
+  left: 13px;
+  background: #171513;
+  color: #f5f0eb;
+  padding: 8px 11px;
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.lips-bundle-info {
+  padding: 19px 16px 20px;
+}
+
+.lips-bundle-label {
+  color: #cdbbaa;
+  font-size: 9px;
+  letter-spacing: 1.4px;
+}
+
+.lips-bundle-info h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 16px;
+  line-height: 1.5;
+  font-weight: 400;
+  margin: 12px 0 7px;
+}
+
+.lips-bundle-info > p {
+  color: #b8ada5;
+  font-size: 11px;
+  line-height: 1.7;
+  min-height: 38px;
+}
+
+.lips-bundle-pricing {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+  margin: 18px 0;
+}
+
+.lips-bundle-pricing strong {
+  font-size: 17px;
+}
+
+.lips-bundle-pricing del {
+  color: #81766f;
+  font-size: 11px;
+}
+
+.lips-bundle-pricing > span {
+  width: 100%;
+  color: #cdbbaa;
+  font-size: 10px;
+}
+
+.lips-bundle-info button {
+  width: 100%;
+  padding: 13px 8px;
+  background: #cdbbaa;
+  color: #080808;
+  border: 1px solid #cdbbaa;
+  font-size: 9px;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
+
+.lips-bundle-info button:hover {
+  background: transparent;
+  color: #cdbbaa;
+}
+
+@media (max-width: 1000px) {
+  .lips-bundle-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .lips-bundle-section {
+    padding: 55px 5%;
+  }
+
+  .lips-bundle-grid {
+    gap: 14px;
+  }
+
+  .lips-bundle-image {
+    height: 220px;
+  }
+
+  .lips-bundle-info {
+    padding: 13px 10px;
+  }
+
+  .lips-bundle-info h3 {
+    font-size: 14px;
+  }
+}
+
+/* ===== OVX LIGHT BEIGE LUXURY THEME ===== */
+
+:root {
+  --ovx-bg: #F3EAE0;
+  --ovx-surface: #FAF6F0;
+  --ovx-maroon: #651F32;
+  --ovx-maroon-dark: #451321;
+  --ovx-text: #38252A;
+  --ovx-muted: #806D69;
+  --ovx-border: #DDCFC3;
+}
+
+html, body, #root {
+  background: var(--ovx-bg) !important;
+  color: var(--ovx-text);
+}
+
+body {
+  background-color: var(--ovx-bg) !important;
+}
+
+main,
+.home-page,
+.lips-page,
+.bag-page,
+.wishlist-page {
+  background-color: var(--ovx-bg) !important;
+  color: var(--ovx-text);
+}
+
+.lips-bundle-section {
+  background: var(--ovx-bg) !important;
+}
+
+.shop-product-card,
+.lips-bundle-card {
+  background: var(--ovx-surface) !important;
+  border: 1px solid var(--ovx-border);
+}
+
+.shop-product-info h3,
+.lips-bundle-info h3,
+.lips-bundle-heading h2 {
+  color: var(--ovx-maroon) !important;
+}
+
+.shop-product-info p,
+.lips-bundle-info p {
+  color: var(--ovx-muted) !important;
+}
+
+.shop-product-bottom button,
+.lips-bundle-info button {
+  background: var(--ovx-maroon) !important;
+  color: #fff !important;
+  border-color: var(--ovx-maroon) !important;
+}
+
+.shop-product-bottom button:hover,
+.lips-bundle-info button:hover {
+  background: var(--ovx-maroon-dark) !important;
+}
+
+
+/* ===== OVX REFINED BEIGE + MAROON DESIGN ===== */
+
+:root {
+  --ovx-bg: #F7F3EE;
+  --ovx-card: #FCFAF7;
+  --ovx-maroon: #713447;
+  --ovx-text: #302A28;
+  --ovx-muted: #827773;
+  --ovx-border: #E8DED5;
+}
+
+/* Main backgrounds */
+html, body, #root,
+.home-page,
+.lips-page,
+.bag-page,
+.wishlist-page,
+.lips-bundle-section {
+  background: var(--ovx-bg) !important;
+  color: var(--ovx-text) !important;
+}
+
+/* Product cards */
+.shop-product-card,
+.lips-bundle-card {
+  background: var(--ovx-card) !important;
+  border: 1px solid var(--ovx-border) !important;
+  box-shadow: none !important;
+}
+
+/* Product information — clean, minimal typography */
+.shop-product-info,
+.lips-bundle-info {
+  font-family: 'DM Sans', sans-serif !important;
+  text-align: left;
+}
+
+.shop-product-shade,
+.lips-bundle-label {
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 9px !important;
+  font-weight: 500 !important;
+  letter-spacing: 1.1px !important;
+  color: #92766F !important;
+  text-transform: uppercase;
+}
+
+.shop-product-info h3,
+.lips-bundle-info h3 {
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.1px !important;
+  line-height: 1.5 !important;
+  color: #382C2D !important;
+  margin: 7px 0 5px !important;
+}
+
+.shop-product-info p,
+.lips-bundle-info p {
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 11px !important;
+  font-weight: 400 !important;
+  line-height: 1.6 !important;
+  letter-spacing: 0 !important;
+  color: #887B75 !important;
+}
+
+.shop-product-bottom strong,
+.lips-bundle-pricing strong {
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+  color: #382C2D !important;
+}
+
+/* Buttons */
+.shop-product-bottom button,
+.lips-bundle-info button {
+  background: var(--ovx-maroon) !important;
+  color: #fff !important;
+  border: 1px solid var(--ovx-maroon) !important;
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 9px !important;
+  font-weight: 500 !important;
+  letter-spacing: 0.8px !important;
+  border-radius: 0 !important;
+}
+
+/* Bundle section */
+.lips-bundle-heading h2 {
+  font-family: 'DM Sans', sans-serif !important;
+  font-weight: 400 !important;
+  font-size: 27px !important;
+  color: var(--ovx-maroon) !important;
+  letter-spacing: -0.5px !important;
+}
+
+.lips-bundle-heading p {
+  font-family: 'DM Sans', sans-serif !important;
+  font-size: 12px !important;
+  color: var(--ovx-muted) !important;
+}
+
+/* Keep product images undistorted */
+.shop-product-image img,
+.lips-bundle-image img {
+  object-fit: contain !important;
+  max-width: 100%;
+  height: 100%;
+}
+
+
+/* ===== OVX PRODUCT GRID AND IMAGE FIX ===== */
+
+/* Three products per row on laptop and desktop */
+.lips-products-grid,
+.lips-product-grid,
+.shop-products-grid,
+.shop-product-grid,
+.products-grid,
+.lips-bundle-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  column-gap: 30px !important;
+  row-gap: 48px !important;
+  align-items: start !important;
+}
+
+/* Give product cards enough room */
+.shop-product-card,
+.lips-bundle-card {
+  width: 100% !important;
+  min-width: 0 !important;
+  overflow: hidden;
+}
+
+/* Preserve each product image's original orientation */
+.shop-product-image,
+.lips-bundle-image {
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: auto !important;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* No stretching, cropping or forced image dimensions */
+.shop-product-image img,
+.lips-bundle-image img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  padding: 0 !important;
+}
+
+/* More breathing room for product descriptions */
+.shop-product-info,
+.lips-bundle-info {
+  padding: 14px 2px 18px !important;
+  min-width: 0;
+}
+
+.shop-product-info h3,
+.lips-bundle-info h3 {
+  margin-top: 9px !important;
+  margin-bottom: 7px !important;
+  line-height: 1.55 !important;
+  overflow-wrap: anywhere;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .lips-products-grid,
+  .lips-product-grid,
+  .shop-products-grid,
+  .shop-product-grid,
+  .products-grid,
+  .lips-bundle-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 32px 20px !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 520px) {
+  .lips-products-grid,
+  .lips-product-grid,
+  .shop-products-grid,
+  .shop-product-grid,
+  .products-grid,
+  .lips-bundle-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 25px 12px !important;
+  }
+}
+
+
+/* ===== OVX PRODUCT IMAGE AND SPACING REFINEMENT ===== */
+
+/* Equal-sized product image frames */
+.shop-product-image,
+.lips-bundle-image {
+  width: 100% !important;
+  height: 390px !important;
+  aspect-ratio: 4 / 5 !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  overflow: hidden !important;
+  background: #F0E9E1 !important;
+  padding: 12px !important;
+  box-sizing: border-box !important;
+}
+
+/* Slightly enlarge products inside their frames */
+.shop-product-image img,
+.lips-bundle-image img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  transform: scale(1.12) !important;
+  transition: transform 0.35s ease !important;
+}
+
+/* Subtle hover zoom */
+.shop-product-card:hover .shop-product-image img,
+.lips-bundle-card:hover .lips-bundle-image img {
+  transform: scale(1.17) !important;
+}
+
+/* Space between image frame and product details */
+.shop-product-info,
+.lips-bundle-info {
+  padding: 20px 10px 18px !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+}
+
+/* Refined product text spacing */
+.shop-product-info .shop-product-shade,
+.lips-bundle-info .lips-bundle-label {
+  display: block;
+  margin-bottom: 9px !important;
+}
+
+.shop-product-info h3,
+.lips-bundle-info h3 {
+  margin: 0 0 9px !important;
+  line-height: 1.5 !important;
+}
+
+.shop-product-info p,
+.lips-bundle-info p {
+  margin: 0 0 15px !important;
+  line-height: 1.65 !important;
+}
+
+.shop-product-bottom {
+  margin-top: 16px !important;
+  padding-top: 12px !important;
+}
+
+/* Smaller screens */
+@media (max-width: 900px) {
+  .shop-product-image,
+  .lips-bundle-image {
+    height: 300px !important;
+  }
+}
+
+@media (max-width: 520px) {
+  .shop-product-image,
+  .lips-bundle-image {
+    height: 230px !important;
+  }
+
+  .shop-product-info,
+  .lips-bundle-info {
+    padding: 15px 5px !important;
+  }
+}
+
+
+/* ===== OVX BLACK + IVORY LUXURY PALETTE ===== */
+
+:root {
+  --ovx-bg: #F7F3EE;
+  --ovx-card: #FCFAF7;
+  --ovx-maroon: #111111;
+  --ovx-maroon-dark: #000000;
+  --ovx-text: #211F1D;
+  --ovx-muted: #817A74;
+  --ovx-border: #E7DED5;
+}
+
+html, body, #root,
+.home-page, .lips-page,
+.bag-page, .wishlist-page,
+.lips-bundle-section {
+  background-color: var(--ovx-bg) !important;
+  color: var(--ovx-text) !important;
+}
+
+.shop-product-info h3,
+.lips-bundle-info h3,
+.lips-bundle-heading h2 {
+  color: #171717 !important;
+}
+
+.shop-product-bottom button,
+.lips-bundle-info button {
+  background: #111 !important;
+  color: #fff !important;
+  border-color: #111 !important;
+}
+
+.shop-product-bottom button:hover,
+.lips-bundle-info button:hover {
+  background: #383838 !important;
+}
+
+.wishlist-heart {
+  color: #111 !important;
+}
+
+
+/* OVX product links and detail-page card layout */
+.shop-product-title-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.shop-product-title-link:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.shop-product-image > a {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.shop-products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 38px 28px;
+  align-items: start;
+}
+
+.shop-product-image {
+  height: 390px !important;
+  background: #F0E9E1 !important;
+  overflow: hidden;
+}
+
+.shop-product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain !important;
+  padding: 12px;
+  transition: transform .35s ease;
+}
+
+.shop-product-card:hover .shop-product-image img {
+  transform: scale(1.06);
+}
+
+.shop-product-info {
+  padding: 19px 10px 18px !important;
+}
+
+.shop-product-info h3 {
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  line-height: 1.5 !important;
+  margin: 7px 0 !important;
+}
+
+.shop-product-info p {
+  font-size: 11px !important;
+  line-height: 1.65 !important;
+}
+
+.lips-bundle-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 28px;
+}
+
+.lips-liner-copy > .shop-product-card {
+  max-width: 360px;
+  margin-top: 25px;
+}
+
+@media (max-width: 900px) {
+  .shop-products-grid,
+  .lips-bundle-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 25px 16px;
+  }
+
+  .shop-product-image {
+    height: 300px !important;
+  }
+}
+
+@media (max-width: 520px) {
+  .shop-product-image {
+    height: 230px !important;
+  }
+
+  .shop-product-info {
+    padding: 14px 5px !important;
+  }
+}
+
+
+/* =========================================
+   OVX — FINAL PRODUCT GALLERY REFINEMENT
+   ========================================= */
+
+.shop-products-grid,
+.shop-product-grid,
+.products-grid,
+.lips-products-grid,
+.lips-product-grid,
+.lips-bundle-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  column-gap: 30px !important;
+  row-gap: 48px !important;
+  align-items: start !important;
+}
+
+.shop-product-card,
+.lips-bundle-card {
+  min-width: 0 !important;
+  overflow: visible !important;
+  background: #FCFAF7 !important;
+  border: 1px solid #E7DED5 !important;
+  box-shadow: none !important;
+}
+
+/* Consistent image display area */
+.shop-product-image,
+.lips-bundle-image {
+  width: 100% !important;
+  height: 390px !important;
+  aspect-ratio: auto !important;
+  padding: 14px !important;
+  box-sizing: border-box !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+  background: #F0EAE3 !important;
+}
+
+/* Preserve each photograph's natural proportions */
+.shop-product-image > a {
+  width: 100% !important;
+  height: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.shop-product-image img,
+.lips-bundle-image img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  padding: 0 !important;
+  transform: scale(1.08);
+  transition: transform .4s ease;
+}
+
+.shop-product-card:hover .shop-product-image img,
+.lips-bundle-card:hover .lips-bundle-image img {
+  transform: scale(1.15);
+}
+
+/* Generous separation from image frame */
+.shop-product-info,
+.lips-bundle-info {
+  padding: 27px 15px 20px !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  text-align: left !important;
+  background: #FCFAF7 !important;
+}
+
+/* Shade label */
+.shop-product-shade,
+.lips-bundle-label {
+  display: block !important;
+  margin: 0 0 11px !important;
+  color: #817A74 !important;
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 9px !important;
+  font-weight: 500 !important;
+  letter-spacing: 1.4px !important;
+  line-height: 1.5 !important;
+}
+
+/* Product name */
+.shop-product-info h3,
+.lips-bundle-info h3 {
+  margin: 0 0 10px !important;
+  color: #171717 !important;
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 500 !important;
+  line-height: 1.6 !important;
+  letter-spacing: .1px !important;
+}
+
+/* Product description */
+.shop-product-info > p,
+.lips-bundle-info > p {
+  margin: 0 0 17px !important;
+  color: #817A74 !important;
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 11px !important;
+  line-height: 1.7 !important;
+}
+
+/* Price and action */
+.shop-product-bottom {
+  margin-top: 17px !important;
+  padding-top: 13px !important;
+  border-top: 1px solid #E7DED5 !important;
+}
+
+.shop-product-bottom strong,
+.lips-bundle-pricing strong {
+  color: #171717 !important;
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
+
+/* Black buttons */
+.shop-product-bottom button,
+.lips-bundle-info button {
+  background: #111 !important;
+  color: #fff !important;
+  border: 1px solid #111 !important;
+  font-family: "DM Sans", sans-serif !important;
+  font-size: 9px !important;
+  letter-spacing: 1px !important;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .shop-products-grid,
+  .shop-product-grid,
+  .products-grid,
+  .lips-products-grid,
+  .lips-product-grid,
+  .lips-bundle-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 34px 18px !important;
+  }
+
+  .shop-product-image,
+  .lips-bundle-image {
+    height: 320px !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 520px) {
+  .shop-product-image,
+  .lips-bundle-image {
+    height: 230px !important;
+    padding: 9px !important;
+  }
+
+  .shop-product-info,
+  .lips-bundle-info {
+    padding: 19px 8px 15px !important;
+  }
+}
+
+
+/* OVX — REMOVE EMPTY SPACE AROUND PRODUCT PHOTOS */
+
+.shop-product-image,
+.lips-bundle-image {
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: #F0EAE3 !important;
+}
+
+.shop-product-image > a {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.shop-product-image img,
+.lips-bundle-image img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  padding: 0 !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  transform: scale(1.02) !important;
+}
+
+.shop-product-card:hover .shop-product-image img,
+.lips-bundle-card:hover .lips-bundle-image img {
+  transform: scale(1.07) !important;
+}
+
+
+/* OVX — NATURAL IMAGE ORIENTATION */
+.shop-product-image,
+.lips-bundle-image {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: #F0EAE3 !important;
+}
+
+.shop-product-image > a {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+}
+
+.shop-product-image img,
+.lips-bundle-image img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  padding: 0 !important;
+  transform: none !important;
+}
+
+.shop-product-info,
+.lips-bundle-info {
+  padding: 22px 12px 18px !important;
+}
+
+
+/* OVX — EQUAL PRODUCT FRAMES */
+.shop-product-image,
+.lips-bundle-image {
+  width: 100% !important;
+  height: 390px !important;
+  aspect-ratio: auto !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #F0EAE3 !important;
+}
+
+.shop-product-image > a {
+  width: 100% !important;
+  height: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.shop-product-image img,
+.lips-bundle-image img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  padding: 0 !important;
+  transform: scale(1.12) !important;
+}
+
+/* Extra zoom for images that look too small */
+.shop-product-card:nth-child(3n) .shop-product-image img {
+  transform: scale(1.25) !important;
+}
+
+
+/* RESET IMAGE ZOOM — preserve original product appearance */
+.shop-product-image img,
+.lips-bundle-image img {
+  transform: none !important;
+  object-fit: contain !important;
+}
+
+/* Keep equal-sized frames */
+.shop-product-image,
+.lips-bundle-image {
+  height: 390px !important;
+  overflow: hidden !important;
+}
+
+
+/* OVX — RESTORE ORIGINAL IMAGE ORIENTATIONS */
+
+.shop-product-image,
+.lips-bundle-image {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+.shop-product-image > a {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+}
+
+.shop-product-image img,
+.lips-bundle-image img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  aspect-ratio: auto !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  padding: 0 !important;
+  transform: none !important;
+}
+
+/* Keep product information separated from the image */
+.shop-product-info,
+.lips-bundle-info {
+  padding-top: 24px !important;
+}
+
+
+/* =========================================
+   OVX SIGNATURE WISHLIST — LOVE MARK
+   ========================================= */
+
+.shop-product-image {
+  position: relative;
+}
+
+.shop-product-image .wishlist-heart {
+  position: absolute;
+  z-index: 5;
+  top: 16px;
+  right: 16px;
+  width: 49px;
+  height: 57px;
+  padding: 7px 0 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  border: 1px solid rgba(30, 25, 22, .16);
+  border-radius: 25px;
+  background: rgba(250, 247, 242, .94);
+  color: #171513;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, .09);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  cursor: pointer;
+  transition:
+    background .3s ease,
+    color .3s ease,
+    border-color .3s ease,
+    transform .3s ease,
+    box-shadow .3s ease;
+}
+
+.shop-product-image .wishlist-heart:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .16);
+  border-color: #b9a38d;
+}
+
+.wishlist-heart-symbol {
+  display: block;
+  font-family: Arial, sans-serif;
+  font-size: 24px;
+  line-height: 25px;
+  font-weight: 400;
+  transition: transform .3s ease;
+}
+
+.wishlist-heart-label {
+  display: block;
+  font-family: "DM Sans", sans-serif;
+  font-size: 7px;
+  line-height: 9px;
+  letter-spacing: 1.1px;
+  font-weight: 600;
+}
+
+.wishlist-sparkle {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  font-size: 9px;
+  color: #b99a70;
+  opacity: 0;
+  transform: scale(.3) rotate(-35deg);
+  transition: .3s ease;
+}
+
+.shop-product-image .wishlist-heart.saved {
+  background: #111;
+  color: #f8f2e9;
+  border-color: #111;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, .2);
+}
+
+.wishlist-heart.saved .wishlist-heart-symbol {
+  animation: ovx-heart-pop .38s ease;
+}
+
+.wishlist-heart.saved .wishlist-sparkle {
+  opacity: 1;
+  transform: scale(1) rotate(0);
+}
+
+.shop-product-image .wishlist-heart.saved:hover {
+  background: #29231e;
+  border-color: #b99a70;
+}
+
+@keyframes ovx-heart-pop {
+  0% { transform: scale(.65); }
+  55% { transform: scale(1.28); }
+  100% { transform: scale(1); }
+}
+
+.shop-product-image .wishlist-heart:focus-visible {
+  outline: 2px solid #b99a70;
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .shop-product-image .wishlist-heart {
+    top: 10px;
+    right: 10px;
+    width: 43px;
+    height: 51px;
+  }
+
+  .wishlist-heart-symbol {
+    font-size: 22px;
+  }
+}
+
+/* =========================================
+   OVX PINK KISS WISHLIST
+   ========================================= */
+
+.shop-product-image {
+  position: relative;
+}
+
+.shop-product-image .wishlist-heart {
+  position: absolute;
+  z-index: 6;
+  top: 16px;
+  right: 16px;
+  width: 43px;
+  height: 43px;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 0;
+  background: transparent !important;
+  color: #e9a0b4;
+  cursor: pointer;
+  box-shadow: none !important;
+  opacity: .30;
+  transition: opacity .3s ease, transform .3s ease;
+}
+
+.kiss-mark-svg {
+  display: block;
+  width: 34px;
+  height: 34px;
+  overflow: visible;
+  transform-origin: center;
+  transition: transform .3s ease;
+}
+
+.kiss-lips {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.25;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: fill .25s ease, stroke-width .25s ease;
+}
+
+.kiss-detail {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.05;
+  stroke-linecap: round;
+  opacity: .8;
+  transition: opacity .25s ease;
+}
+
+.shop-product-image .wishlist-heart:hover {
+  opacity: .85;
+  transform: scale(1.12);
+}
+
+.shop-product-image .wishlist-heart.saved {
+  opacity: 1;
+  color: #e58eaa;
+}
+
+.shop-product-image .wishlist-heart.saved .kiss-lips {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: .7;
+}
+
+.shop-product-image .wishlist-heart.saved .kiss-detail {
+  stroke: #fff0f4;
+  opacity: .95;
+}
+
+.shop-product-image .wishlist-heart.saved .kiss-mark-svg {
+  animation: ovx-kiss-stamp .55s cubic-bezier(.18,.89,.32,1.35);
+}
+
+@keyframes ovx-kiss-stamp {
+  0% {
+    transform: scale(.25) rotate(-24deg);
+    opacity: .15;
+  }
+  55% {
+    transform: scale(1.3) rotate(8deg);
+    opacity: 1;
+  }
+  78% {
+    transform: scale(.92) rotate(-3deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+}
+
+.shop-product-image .wishlist-heart:focus-visible {
+  outline: 1px solid #e58eaa;
+  outline-offset: 3px;
+  border-radius: 50%;
+}
+
+@media (max-width: 600px) {
+  .shop-product-image .wishlist-heart {
+    top: 9px;
+    right: 9px;
+    width: 37px;
+    height: 37px;
+  }
+
+  .kiss-mark-svg {
+    width: 30px;
+    height: 30px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shop-product-image .wishlist-heart,
+  .kiss-mark-svg {
+    transition: none;
+    animation: none !important;
+  }
+}
+
+/* OVX — refined pink lipstick kiss wishlist */
+.shop-product-image .wishlist-heart {
+  position: absolute !important;
+  top: 13px !important;
+  right: 13px !important;
+  z-index: 5 !important;
+  width: 39px !important;
+  height: 39px !important;
+  padding: 5px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: #e58eaa !important;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.shop-product-image .wishlist-heart:hover {
+  background: transparent !important;
+  transform: scale(1.08);
+}
+
+.shop-product-image .wishlist-heart .kiss-mark-svg {
+  display: block !important;
+  width: 29px !important;
+  height: 24px !important;
+  overflow: visible;
+  fill: none !important;
+  stroke: none !important;
+  opacity: 0.32;
+  transform-origin: center;
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+.shop-product-image .wishlist-heart .kiss-lips {
+  fill: #e58eaa !important;
+  stroke: #e58eaa !important;
+  stroke-width: 0.7 !important;
+  stroke-linejoin: round !important;
+}
+
+.shop-product-image .wishlist-heart .kiss-separation {
+  fill: none !important;
+  stroke: #e58eaa !important;
+  stroke-width: 1.05 !important;
+  stroke-linecap: round !important;
+}
+
+.shop-product-image .wishlist-heart.saved .kiss-mark-svg {
+  opacity: 1 !important;
+  animation: ovx-kiss-stamp 430ms cubic-bezier(.2,.8,.25,1.25);
+}
+
+.shop-product-image .wishlist-heart.saved .kiss-lips {
+  fill: #e58eaa !important;
+  stroke: #e58eaa !important;
+}
+
+.shop-product-image .wishlist-heart.saved .kiss-separation {
+  stroke: #fff7f8 !important;
+  stroke-width: 0.85 !important;
+}
+
+@keyframes ovx-kiss-stamp {
+  0% {
+    transform: scale(.45) rotate(-13deg);
+    opacity: .25;
+  }
+  65% {
+    transform: scale(1.18) rotate(3deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) rotate(0);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shop-product-image .wishlist-heart .kiss-mark-svg {
+    transition: none;
+  }
+  .shop-product-image .wishlist-heart.saved .kiss-mark-svg {
+    animation: none;
+  }
+}
+
+
+/* OVX — PRECISE BURGUNDY LIP PRINT */
+.shop-product-image .wishlist-heart {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+  width: 43px !important;
+  height: 43px !important;
+  padding: 7px !important;
+  color: #70152f !important;
+}
+
+.shop-product-image .kiss-mark-svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.shop-product-image .kiss-lips {
+  fill: transparent !important;
+  stroke: #70152f !important;
+  stroke-width: 1.35;
+  stroke-linejoin: round;
+  opacity: .42;
+  transition: fill .25s ease, opacity .25s ease;
+}
+
+.shop-product-image .kiss-separation {
+  fill: none;
+  stroke: #70152f !important;
+  stroke-width: 1.15;
+  stroke-linecap: round;
+  opacity: .42;
+  transition: opacity .25s ease;
+}
+
+.shop-product-image .wishlist-heart.saved .kiss-lips {
+  fill: #70152f !important;
+  stroke: #70152f !important;
+  opacity: 1;
+}
+
+.shop-product-image .wishlist-heart.saved .kiss-separation {
+  stroke: #f5dfe5 !important;
+  opacity: .95;
+}
+
+.shop-product-image .wishlist-heart.saved .kiss-mark-svg {
+  animation: ovx-lip-print .48s cubic-bezier(.2,.8,.25,1.3);
+}
+
+@keyframes ovx-lip-print {
+  0% { transform: scale(.55) rotate(-8deg); }
+  65% { transform: scale(1.17) rotate(2deg); }
+  100% { transform: scale(1) rotate(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shop-product-image .wishlist-heart.saved .kiss-mark-svg {
+    animation: none;
+  }
+}
