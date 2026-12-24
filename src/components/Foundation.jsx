@@ -1,7 +1,8 @@
 ﻿import ProductCard from "./ProductCard";
-import { foundationProducts } from "../data/products";
+import { useProducts } from "../context/ProductsContext";
 
 export default function Foundation() {
+  const { products } = useProducts();
   return (
     <section className="foundation-section" id="foundation">
       <div className="foundation-heading">
@@ -10,7 +11,7 @@ export default function Foundation() {
         <p>Where skin meets its most beautiful expression.</p>
       </div>
       <div className="shop-products-grid">
-        {foundationProducts.map(product => (
+        {products.filter(product => product.category === "foundation").map(product => (
           <ProductCard key={product.id} product={product} />
         ))}
       </div>
@@ -21,3 +22,4 @@ export default function Foundation() {
     </section>
   );
 }
+

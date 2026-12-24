@@ -1,7 +1,8 @@
 ﻿import ProductCard from "./ProductCard";
-import { blushProducts } from "../data/products";
+import { useProducts } from "../context/ProductsContext";
 
 export default function Blush() {
+  const { products } = useProducts();
   return (
     <section className="blush-section" id="blush">
       <div className="blush-heading">
@@ -10,7 +11,7 @@ export default function Blush() {
         <span></span>
       </div>
       <div className="shop-products-grid">
-        {blushProducts.map(product => (
+        {products.filter(product => product.category === "blush").map(product => (
           <ProductCard key={product.id} product={product} />
         ))}
       </div>
@@ -27,3 +28,4 @@ export default function Blush() {
     </section>
   );
 }
+

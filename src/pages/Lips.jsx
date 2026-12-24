@@ -1,9 +1,5 @@
 ﻿import ProductCard from "../components/ProductCard";
-import {
-  lipstickProducts,
-  bundleProducts,
-  lipLinerProducts
-} from "../data/products";
+import { useProducts } from "../context/ProductsContext";
 
 export default function Lips() {
   const liner = lipLinerProducts[0];
@@ -68,3 +64,4 @@ export default function Lips() {
     </main>
   );
 }
+

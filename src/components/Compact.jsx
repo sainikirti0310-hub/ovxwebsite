@@ -1,7 +1,8 @@
 ﻿import ProductCard from "./ProductCard";
-import { compactProducts } from "../data/products";
+import { useProducts } from "../context/ProductsContext";
 
 export default function Compact() {
+  const { products } = useProducts();
   return (
     <section className="compact-section" id="compact">
       <div className="compact-heading">
@@ -10,10 +11,11 @@ export default function Compact() {
         <p>Refine your finish. Keep your confidence.</p>
       </div>
       <div className="shop-products-grid">
-        {compactProducts.map(product => (
+        {products.filter(product => product.category === "compact").map(product => (
           <ProductCard key={product.id} product={product} />
         ))}
       </div>
     </section>
   );
 }
+

@@ -1,7 +1,8 @@
 ﻿import ProductCard from "./ProductCard";
-import { mascaraProducts } from "../data/products";
+import { useProducts } from "../context/ProductsContext";
 
 export default function Mascara() {
+  const { products } = useProducts();
   return (
     <section className="mascara-section" id="mascara">
       <div className="mascara-heading">
@@ -10,7 +11,7 @@ export default function Mascara() {
         <span></span>
       </div>
       <div className="shop-products-grid">
-        {mascaraProducts.map(product => (
+        {products.filter(product => product.category === "mascara").map(product => (
           <ProductCard key={product.id} product={product} />
         ))}
       </div>
@@ -18,3 +19,4 @@ export default function Mascara() {
     </section>
   );
 }
+

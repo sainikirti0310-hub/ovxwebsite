@@ -1,5 +1,6 @@
 ﻿import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 import { ShopProvider, useShop } from "./context/ShopContext";
+import { ProductsProvider } from "./context/ProductsContext";
 import Home from "./pages/Home";
 import Lips from "./pages/Lips";
 import Bag from "./pages/Bag";
@@ -62,8 +63,11 @@ export default function App() {
   return (
     <BrowserRouter>
       <ShopProvider>
-        <AppContent />
+        <ProductsProvider>
+          <AppContent />
+        </ProductsProvider>
       </ShopProvider>
     </BrowserRouter>
   );
 }
+

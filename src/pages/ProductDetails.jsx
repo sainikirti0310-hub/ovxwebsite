@@ -1,24 +1,27 @@
 ﻿import { useState, useEffect } from "react";
 import { Link, useNavigate, useParams } from "react-router-dom";
-import { getProductById, allProducts } from "../data/products";
+import { useProducts } from "../context/ProductsContext";
 import { useShop } from "../context/ShopContext";
 import ProductCard from "../components/ProductCard";
 import "./ProductDetails.css";
 
 export default function ProductDetails() {
   const { id } = useParams();
+  const { products, loading, error } = useProducts();
   useEffect(() => {
     window.scrollTo(0, 0);
   }, [id]);
   const navigate = useNavigate();
   const { addToBag, toggleWishlist, isWishlisted } = useShop();
 
-  const product = getProductById(id);
+  const product = products.find(item => item.id === id);
   const [quantity, setQuantity] = useState(1);
   const [pin, setPin] = useState("");
   const [pinMessage, setPinMessage] = useState("");
   const [activeImage, setActiveImage] = useState(0);
 
+  if (loading) return <main className="pd-not-found"><h1>Loading product...</h1></main>;
+  if (error) return <main className="pd-not-found"><h1>Unable to load products</h1><p>{error}</p></main>;
   if (!product) {
     return (
       <main className="pd-not-found">
@@ -35,7 +38,7 @@ export default function ProductDetails() {
     : [product.image];
 
   const saved = isWishlisted(product.id);
-  const related = allProducts
+  const related = products
     .filter(item => item.category === product.category && item.id !== product.id)
     .slice(0, 3);
 
@@ -256,4 +259,5 @@ export default function ProductDetails() {
     </main>
   );
 }
+
 
